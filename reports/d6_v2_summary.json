@@ -1,0 +1,281 @@
+{
+  "note": "Second (final) use of the test split; v2 settings fixed on validation beforehand.",
+  "artifact": {
+    "model": "M6 tags alpha=0.5 pop=0.05",
+    "built_at": "2026-11-26T02:29:11+00:00",
+    "git_commit": "b7abbba",
+    "params": {
+      "genre_source": "labels",
+      "alpha": 0.5,
+      "tau": 0.3,
+      "lam": 0.0,
+      "pop_w": 0.05,
+      "hide_unless_seeded": [
+        "children",
+        "kids",
+        "sleep"
+      ],
+      "lang_filter": true,
+      "itunes_artists_cached": 1275
+    }
+  },
+  "n_users": 766,
+  "test_tracks": 11630,
+  "catalog_pop_median": 35.0,
+  "test": {
+    "B1 Popularity": {
+      "r50": 0.0056,
+      "r50_ci95": [
+        0.0035,
+        0.0082
+      ],
+      "r10": 0.0021,
+      "hit10": 0.0209,
+      "r50_single": 0.0052,
+      "r50_mixed": 0.006,
+      "r50_other_album": 0.0051,
+      "both_tastes_served50": 0.0
+    },
+    "M1 Cosine centroid (app)": {
+      "r50": 0.0878,
+      "r50_ci95": [
+        0.077,
+        0.0988
+      ],
+      "r10": 0.0456,
+      "hit10": 0.2402,
+      "r50_single": 0.135,
+      "r50_mixed": 0.0446,
+      "r50_other_album": 0.0721,
+      "both_tastes_served50": 0.0425
+    },
+    "M5 alpha=2.0 leaf=10": {
+      "r50": 0.1454,
+      "r50_ci95": [
+        0.1328,
+        0.158
+      ],
+      "r10": 0.0955,
+      "hit10": 0.4517,
+      "r50_single": 0.2003,
+      "r50_mixed": 0.0951,
+      "r50_other_album": 0.1191,
+      "both_tastes_served50": 0.1375
+    },
+    "B2 Genre tags only": {
+      "r50": 0.444,
+      "r50_ci95": [
+        0.4227,
+        0.4642
+      ],
+      "r10": 0.2042,
+      "hit10": 0.6031,
+      "r50_single": 0.5672,
+      "r50_mixed": 0.3312,
+      "r50_other_album": 0.4421,
+      "both_tastes_served50": 0.4375
+    },
+    "M6 v2 (frozen, live)": {
+      "r50": 0.5128,
+      "r50_ci95": [
+        0.4946,
+        0.5307
+      ],
+      "r10": 0.3588,
+      "hit10": 0.8721,
+      "r50_single": 0.6356,
+      "r50_mixed": 0.4005,
+      "r50_other_album": 0.4675,
+      "both_tastes_served50": 0.625
+    }
+  },
+  "paired": {
+    "M6_vs_popularity": {
+      "mean_diff": 0.5072,
+      "ci95": [
+        0.4895,
+        0.5258
+      ],
+      "wilcoxon_p": 6.74e-127
+    },
+    "M6_vs_M5": {
+      "mean_diff": 0.3674,
+      "ci95": [
+        0.3523,
+        0.3829
+      ],
+      "wilcoxon_p": 3.03e-126
+    },
+    "M6_vs_tags_only": {
+      "mean_diff": 0.0689,
+      "ci95": [
+        0.0452,
+        0.0922
+      ],
+      "wilcoxon_p": 1.71e-07
+    },
+    "M6_vs_app_centroid": {
+      "mean_diff": 0.4251,
+      "ci95": [
+        0.4104,
+        0.4411
+      ],
+      "wilcoxon_p": 1.15e-126
+    }
+  },
+  "playlist_top10": {
+    "B1 Popularity": {
+      "genre_agree": 0.033,
+      "kids_rate": 0.0,
+      "n_genres_top10": 16.98,
+      "cross_family_share": 0.7933,
+      "rec_pop_median": 87.0,
+      "share_below_catalog_median": 0.0,
+      "coverage": 0.001
+    },
+    "M1 Cosine centroid (app)": {
+      "genre_agree": 0.1115,
+      "kids_rate": 0.0255,
+      "n_genres_top10": 9.1,
+      "cross_family_share": 0.6594,
+      "rec_pop_median": 34.0,
+      "share_below_catalog_median": 0.5098,
+      "coverage": 0.4318
+    },
+    "M5 alpha=2.0 leaf=10": {
+      "genre_agree": 0.1501,
+      "kids_rate": 0.013,
+      "n_genres_top10": 9.49,
+      "cross_family_share": 0.6091,
+      "rec_pop_median": 35.0,
+      "share_below_catalog_median": 0.4893,
+      "coverage": 0.3689
+    },
+    "B2 Genre tags only": {
+      "genre_agree": 0.9999,
+      "kids_rate": 0.0,
+      "n_genres_top10": 1.75,
+      "cross_family_share": 0.0578,
+      "rec_pop_median": 59.0,
+      "share_below_catalog_median": 0.0931,
+      "coverage": 0.1255
+    },
+    "M6 v2 (frozen, live)": {
+      "genre_agree": 0.9786,
+      "kids_rate": 0.0001,
+      "n_genres_top10": 2.49,
+      "cross_family_share": 0.0727,
+      "rec_pop_median": 36.0,
+      "share_below_catalog_median": 0.4847,
+      "coverage": 0.315
+    }
+  },
+  "v2_by_family": {
+    "Chill & Acoustic": {
+      "n": 36,
+      "r50": 0.6195,
+      "ci95": [
+        0.5164,
+        0.717
+      ],
+      "m5_r50": 0.2403
+    },
+    "Country & Roots": {
+      "n": 14,
+      "r50": 0.546,
+      "ci95": [
+        0.3734,
+        0.719
+      ],
+      "m5_r50": 0.1503
+    },
+    "Electronic": {
+      "n": 66,
+      "r50": 0.5747,
+      "ci95": [
+        0.5145,
+        0.6307
+      ],
+      "m5_r50": 0.1789
+    },
+    "Hip-Hop & R&B": {
+      "n": 12,
+      "r50": 0.6804,
+      "ci95": [
+        0.5468,
+        0.8143
+      ],
+      "m5_r50": 0.1438
+    },
+    "Jazz & Classical": {
+      "n": 15,
+      "r50": 0.8327,
+      "ci95": [
+        0.7432,
+        0.917
+      ],
+      "m5_r50": 0.1802
+    },
+    "Latin": {
+      "n": 39,
+      "r50": 0.6899,
+      "ci95": [
+        0.6326,
+        0.746
+      ],
+      "m5_r50": 0.2303
+    },
+    "Metal": {
+      "n": 37,
+      "r50": 0.6576,
+      "ci95": [
+        0.5805,
+        0.7306
+      ],
+      "m5_r50": 0.2636
+    },
+    "Other": {
+      "n": 16,
+      "r50": 0.6842,
+      "ci95": [
+        0.569,
+        0.808
+      ],
+      "m5_r50": 0.279
+    },
+    "Pop": {
+      "n": 49,
+      "r50": 0.6056,
+      "ci95": [
+        0.5448,
+        0.6654
+      ],
+      "m5_r50": 0.1711
+    },
+    "Rock": {
+      "n": 39,
+      "r50": 0.6047,
+      "ci95": [
+        0.5246,
+        0.6864
+      ],
+      "m5_r50": 0.1671
+    },
+    "World": {
+      "n": 43,
+      "r50": 0.6666,
+      "ci95": [
+        0.5854,
+        0.7442
+      ],
+      "m5_r50": 0.1912
+    }
+  },
+  "validation_v2": {
+    "r50": 0.5037,
+    "r50_mixed": 0.3915,
+    "genre_agree": 0.9846,
+    "kids_rate": 0.0004,
+    "n_genres": 2.2083
+  }
+}
