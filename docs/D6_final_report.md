@@ -99,7 +99,7 @@ M5 uses a soft maximum over liked songs (τ = 0.3), so two different tastes are 
 6. **Tag-inflation fallacy.** Same-artist held-out songs share the seeds' genre tags, so any tag model looks better on this proxy than it would for real listeners. *Check:* the B2 tags-only baseline; we credit the musical features only with v2's gain over B2 (+0.069). v2's popularity boost does **not** skew exposure: median popularity 36, 48% of picks below the catalog median (B2: 59 and 9%).
 
 **Reuse and leakage disclosures:**
-- Validation was used twice in D3. The test split was used **once**, on Nov 22, 2026, with all settings frozen.
+- Validation was used twice in D3. On Nov 22, 2026 the test split was used for the frozen M5 and the baselines, with all settings frozen.
 - The dislike comparison in §4 was added after the first test run, to answer the question's dislike half. It uses the D3-fixed settings and its own random stream, and no other number changed.
 - Before D5, the app's `songs.json` held 5,010 test-split songs for browsing. They were never used to fit, tune or select any model. D5 rebuilt the file from train + validation only (asserted).
 - **The test split was used twice.** First on Nov 22 for M5 and the baselines. Then on **Nov 28, once, for the frozen v2** (`scripts/final_test_v2.py`), after v2's settings had been fixed on validation (Nov 23–25). Nothing was tuned or selected on test, and B2 was added only as a comparison. The live site runs v2; the D4 API still serves M5 unchanged.
