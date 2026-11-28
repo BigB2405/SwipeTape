@@ -2,8 +2,8 @@
   "note": "Second (final) use of the test split; v2 settings fixed on validation beforehand.",
   "artifact": {
     "model": "M6 tags alpha=0.5 pop=0.05",
-    "built_at": "2026-11-26T02:29:11+00:00",
-    "git_commit": "b7abbba",
+    "built_at": "2026-11-28T16:21:57+00:00",
+    "git_commit": "89c1965",
     "params": {
       "genre_source": "labels",
       "alpha": 0.5,
@@ -16,7 +16,7 @@
         "sleep"
       ],
       "lang_filter": true,
-      "itunes_artists_cached": 1275
+      "itunes_artists_cached": 3777
     }
   },
   "n_users": 766,
