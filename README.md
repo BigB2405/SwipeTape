@@ -2,7 +2,7 @@
 
 SwipeTape is a music discovery web app, shown to users as **SoundSwipe**, built around a Tinder-style swipe. Users listen to 30-second song previews and swipe left or right (or up to "love" a track), and the app builds a personalized playlist from their taste. Our goal is to help listeners get past trending hits and discover smaller artists they would otherwise miss.
 
-**DTSC 3602 · Fall 2026 · Group 10:** Devanshi Parmar, Britain Russell, Aarav Shroff
+**DTSC 3602 · Fall 2026 · Group 10:** Devanshi Parmar, Konstandina Pittman, Britain Russell, Aarav Shroff, Miles Willis
 
 **Research question:** Can shared musical features among songs a user likes or dislikes improve the quality of the personalized playlist produced by a swipe-based recommender?
 
@@ -50,7 +50,7 @@ PIPELINE_PATH=pipeline_v2.joblib uv run --frozen python scripts/check_deployed.p
 | Item | Link |
 |---|---|
 | Final report (PDF, 5 pages) | [`docs/D6_final_report.pdf`](docs/D6_final_report.pdf) · source [`docs/D6_final_report.md`](docs/D6_final_report.md) |
-| Branch / tag | branch `D6` · tag `d6-final` (after review) |
+| Branch / tag | branch `D6` · tag `d6-final` |
 | Final test code | [`scripts/final_test.py`](scripts/final_test.py) · [`scripts/plot_d6.py`](scripts/plot_d6.py) |
 | Results | [`reports/d6_summary.json`](reports/d6_summary.json) · [`reports/d6_results.csv`](reports/d6_results.csv) · [`reports/d6_spot_checks.md`](reports/d6_spot_checks.md) · figures `reports/figures/d6_*.png` |
 | Website / API / docs | https://swipetape-group10.vercel.app (v2) · D4 API (the frozen, test-evaluated model) https://bigb2405--swipetape-api-web.us-east.modal.run · [/docs](https://bigb2405--swipetape-api-web.us-east.modal.run/docs) · v2 API https://bigb2405--swipetape-api-v2-web.us-east.modal.run |
@@ -317,8 +317,8 @@ pipe.named_steps["rec"].recommend(liked_ids=["<track_id>", ...], disliked_ids=[.
 | D2 Data preparation and EDA | Nov 2 | ✅ tag `d2-final` |
 | D3 Model evaluation | Nov 16 | ✅ tag `d3-final` |
 | D4 Fitted scikit-learn pipeline + FastAPI on Modal | Nov 23 | ✅ tag `d4-final` |
-| D5 Vercel frontend calling the live API + Postman tests | Nov 30 | done, branch `D5` · tag `d5-final` |
-| D6 Final report and demo (frozen model on reserved test data) | Dec 2 | ✅ report on branch `D6`; presentation Dec 2 |
+| D5 Vercel frontend calling the live API + Postman tests | Nov 30 | ✅ tag `d5-final` |
+| D6 Final report and demo (frozen model on reserved test data) | Dec 2 | ✅ tag `d6-final`; presentation Dec 2 |
 
 ## Contributions and AI use
 
@@ -326,5 +326,6 @@ pipe.named_steps["rec"].recommend(liked_ids=["<track_id>", ...], disliked_ids=[.
 - **D3:** Britain Russell: evaluation design, model and evaluation code, experiments, first versions of the modeling note. Devanshi Parmar: code review, reproducing the results, revising the modeling note.
 - **D5:** Britain Russell: app redesign (tabs, Home, Find similar, accounts), search endpoint and CORS, tests and Postman. Claude Code drafted the code.
 - **D4:** Aarav Shroff (GitHub `ashroff23`): pipeline refactor (`pipeline_def.py`), FastAPI service, Modal files, tests, Postman collection, and D4 note. Britain Russell: building and verifying the artifact, Modal deployment and fix, local-vs-deployed check.
+- **D6:** Britain Russell: v2 model, final test scripts, figures, final report and slides.
 
 **AI assistance:** Claude Code helped draft the preparation, plotting, dashboard, model, and evaluation code, the notes, and this README, and helped review and reproduce the D3 results, and drafted the D4 API, deployment, tests, and checks. The group reviewed and ran all of it.
