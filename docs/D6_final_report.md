@@ -2,6 +2,7 @@
 
 **Team:** Devanshi Parmar, Konstandina Pittman, Britain Russell, Aarav Shroff, Miles Willis · **Repository:** https://github.com/BigB2405/SwipeTape (tag `d6-final`)  
 **App:** https://swipetape-group10.vercel.app · **Live API (v2, final model):** https://bigb2405--swipetape-api-v2-web.us-east.modal.run ([/docs](https://bigb2405--swipetape-api-v2-web.us-east.modal.run/docs)) · **D4 API (v1, unchanged):** https://bigb2405--swipetape-api-web.us-east.modal.run ([/docs](https://bigb2405--swipetape-api-web.us-east.modal.run/docs)) · **Postman:** [`postman/soundswipe_v2_api.postman_collection.json`](../postman/soundswipe_v2_api.postman_collection.json) (27/27) and [`postman/swipetape_api.postman_collection.json`](../postman/swipetape_api.postman_collection.json) (23/23), screenshots in [`docs/d5_screenshots/`](d5_screenshots/)  
+**Demo video (LinkedIn post, all members tagged):** <https://www.linkedin.com/feed/update/urn:li:activity:7533321117982453760/>  
 **Name:** the website is called **SoundSwipe** (renamed from SwipeTape on Nov 25); the repository, API and URLs keep the original name.  
 **Research question:** Can shared musical features among songs a user likes or dislikes improve the quality of the personalized playlist produced by a swipe-based recommender?
 
